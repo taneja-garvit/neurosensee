@@ -5,7 +5,7 @@ const BACKEND_ORIGIN =
     typeof window !== 'undefined' &&
     (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')
         ? 'http://localhost:5000'
-        : 'https://neurosense-cgc9.onrender.com';
+        : 'https://neurosensee.onrender.com';
 
 const API_BASE_URL = `${BACKEND_ORIGIN}/api`;
 
